@@ -189,11 +189,6 @@ p{line-height:1.55}
 /* mission homepage */
 .band{background:var(--soft)}
 .cite{margin:28px 0 0;max-width:78ch;font-size:14.5px;line-height:1.55;color:var(--ink2)}
-.raven-compact{padding:8px 0 28px}
-.raven-bar{display:flex;align-items:center;justify-content:space-between;gap:24px 40px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px 28px;box-shadow:0 2px 6px rgba(15,22,35,.04)}
-.raven-bar h2{font-size:26px;line-height:1.15;margin:0 0 6px;letter-spacing:-.02em;max-width:none}
-.raven-bar .eyebrow{margin-bottom:4px}
-.raven-bar .raven-copy p:last-child{margin:0;color:var(--ink2);font-size:16px;line-height:1.5;max-width:62ch}
 #the-change .lead,#ownership .lead,#for-owners .lead,#the-change .cite,#ownership .cite{max-width:66ch}
 #the-change h2,#ownership h2,#for-owners h2{margin-bottom:18px}
 #the-change .lead{margin-bottom:40px}
@@ -203,8 +198,6 @@ p{line-height:1.55}
 .waitlist{overflow:visible}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--gold-d);outline-offset:3px}
 @media(max-width:980px){
- .raven-bar{flex-direction:column;align-items:flex-start;padding:22px}
- .raven-compact{padding:4px 0 20px}
  .foot-top{grid-template-columns:1fr}
  .foot-brand .foot-tag{max-width:14em}
 }
