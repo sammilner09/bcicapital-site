@@ -138,7 +138,7 @@ p{line-height:1.55}
 .foot-cols h4{font-size:14px;font-weight:400;color:var(--ink2);margin:0 0 16px}
 .foot-cols a,.foot-cols span{display:block;font-size:15px;margin-bottom:10px}
 .foot-cols a:hover{color:var(--gold-d)}
-.socials{display:flex;gap:10px}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
 .socials a{width:42px;height:42px;border-radius:50%;display:grid!important;place-items:center;background:var(--soft);margin:0!important;transition:background .2s}
 .socials a:hover{background:var(--gold-l)}
 .socials svg{width:20px;height:20px;fill:none;stroke:var(--navy);stroke-width:1.7}.socials svg .f{fill:var(--navy);stroke:none}
