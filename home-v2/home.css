@@ -178,7 +178,7 @@ p{line-height:1.55}
 .foot-brand img{height:34px;width:auto}
 .foot-cols{grid-template-columns:1fr 1fr}
 .ph-tag{display:inline-block!important;font-size:12.5px!important;background:var(--gold-l);color:var(--gold-d);padding:2px 9px;border-radius:999px;margin:0!important}
-.socials{display:flex;gap:10px}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
 .socials a{width:42px;height:42px;border-radius:50%;display:grid!important;place-items:center;background:var(--soft);margin:0!important;transition:background .2s}
 .socials a:hover{background:var(--gold-l)}
 .socials svg{width:20px;height:20px;fill:none;stroke:var(--navy);stroke-width:1.7}.socials svg .f{fill:var(--navy);stroke:none}
