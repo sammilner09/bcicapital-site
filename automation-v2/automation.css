@@ -233,3 +233,14 @@ p{line-height:1.55}
 .dl-note{background:var(--gold-l);border-color:rgba(201,162,39,.45)}
 .dl-note p{color:#3A3424}
 @media (max-width:900px){.dl-grid{grid-template-columns:1fr;gap:28px}.dl-btn{width:100%}}
+
+/* Mac download row (Apple Silicon / Intel) */
+.dl-actions:has(+ .dl-mac){margin-bottom:18px}
+.dl-mac{gap:12px 14px}
+.dl-mac-label{flex-basis:100%;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
+.dl-btn-mac{height:48px;padding:0 22px;font-size:16px;background:#fff;color:var(--navy);border:1.5px solid var(--navy);font-weight:600}
+.dl-btn-mac:hover{background:var(--navy);color:#fff}
+.dl-mac .dl-meta{flex-basis:100%;font-size:14.5px}
+.dl-mac .dl-meta em{font-style:normal;font-weight:600}
+.dl-small + .dl-h3{margin-top:30px}
+@media (max-width:600px){.dl-btn-mac{flex:1 1 100%;justify-content:center}}
