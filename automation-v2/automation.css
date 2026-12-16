@@ -207,3 +207,29 @@ p{line-height:1.55}
   .btn:hover{transform:none}
   .desk .float,.desk .float-b,.desk .float-c,.flow-dot{animation:none}
 }
+
+/* ---- Raven download section (7-day trial) ---- */
+.dl{background:var(--soft)}
+.dl-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:start}
+.dl-eyebrow{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-d);margin:0 0 12px}
+.dl h2{max-width:none;margin-bottom:18px}
+.dl-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin:8px 0 34px}
+.dl-btn{gap:10px;height:56px;padding:0 30px;font-size:18px}
+.dl-btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.dl-meta{color:var(--ink2);font-size:15px}
+.dl-h3{font-size:22px;font-weight:500;letter-spacing:-.01em;margin:0 0 14px}
+.dl-steps{margin:0 0 16px;padding:0;list-style:none;counter-reset:s;display:grid;gap:12px;max-width:60ch}
+.dl-steps li{counter-increment:s;position:relative;padding:14px 18px 14px 58px;background:#fff;border:1px solid var(--line);border-radius:14px;font-size:16.5px;line-height:1.45;color:var(--ink)}
+.dl-steps li::before{content:counter(s);position:absolute;left:16px;top:13px;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font-weight:600;font-size:14px;display:grid;place-items:center}
+.dl-steps em,.dl-small em{font-style:normal;font-weight:600}
+.dl-steps code{font-size:14px;background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+.dl-small{color:var(--ink2);font-size:14.5px;margin:0;max-width:62ch}
+.dl-side{display:grid;gap:14px}
+.dl-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.dl-card h3{font-size:17px;font-weight:600;margin:0 0 8px}
+.dl-card p,.dl-card li{color:var(--ink2);font-size:15px;line-height:1.5;margin:0 0 8px}
+.dl-card ul{margin:0;padding-left:18px}
+.dl-card p:last-child{margin-bottom:0}
+.dl-note{background:var(--gold-l);border-color:rgba(201,162,39,.45)}
+.dl-note p{color:#3A3424}
+@media (max-width:900px){.dl-grid{grid-template-columns:1fr;gap:28px}.dl-btn{width:100%}}
