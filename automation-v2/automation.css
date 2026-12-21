@@ -4,7 +4,7 @@
   --navy:#0F1623;--navy2:#1D2940;--gold:#C9A227;--gold-d:#9A7A14;--gold-l:#F6EFD9;
   --ink:#0F1623;--ink2:#4A5468;--line:#E7E8EC;--soft:#F7F7F9;--r:22px
 }
-*{box-sizing:border-box}html{scroll-behavior:smooth}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;font-family:"Outfit",system-ui,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}img{display:block}
 .wrap{max-width:1200px;margin:0 auto;padding:0 40px}
@@ -29,14 +29,10 @@ a{color:inherit;text-decoration:none}img{display:block}
 .menu-btn span{position:absolute;left:12px;right:12px;height:1.6px;background:var(--ink);transition:transform .2s}
 .menu-btn span:first-child{top:16px}.menu-btn span:last-child{top:23px}
 
-/* page-level status bar */
-.soon-bar{margin-top:68px;background:var(--navy);color:#fff;text-align:center;padding:11px 24px;font-size:13px;font-weight:500;letter-spacing:.12em;text-transform:uppercase}
-.soon-bar b{color:var(--gold);font-weight:600;letter-spacing:.14em}
-
 .chip{display:inline-flex;align-items:center;height:28px;padding:0 11px;border-radius:999px;background:var(--gold-l);color:var(--gold-d);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
 
 /* hero */
-.hero{position:relative;overflow:hidden;padding:72px 40px 80px}
+.hero{position:relative;overflow:hidden;padding:140px 40px 80px}
 .hero-in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
 .hero-copy .rule{margin-bottom:16px}
 .eyebrow{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 18px}
@@ -187,7 +183,7 @@ p{line-height:1.55}
   .wrap,.hero,.later-in{padding-left:22px;padding-right:22px}
   .nav-right .btn-sm{height:36px;padding:0 14px;font-size:14px}
   .brand img{height:26px}
-  .hero{padding:48px 22px 56px}
+  .hero{padding:116px 22px 56px}
   h1{font-size:42px}
   .section{padding:64px 0}
   .later{padding:80px 0}
@@ -208,7 +204,7 @@ p{line-height:1.55}
   .desk .float,.desk .float-b,.desk .float-c,.flow-dot{animation:none}
 }
 
-/* product demo — centered block above the trial download.
+/* product demo — centered block under the hero.
    The page column is left-aligned; this section centers its own rule, type, and player. */
 .product-demo .wrap{text-align:center}
 .product-demo .rule{margin-inline:auto}
@@ -219,43 +215,5 @@ p{line-height:1.55}
 .demo-frame{width:100%;max-width:100%;min-width:0;margin-inline:auto;background:var(--soft);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:0 2px 6px rgba(15,22,35,.04),0 28px 50px -24px rgba(15,22,35,.28);line-height:0}
 .demo-frame video{display:block;width:100%;max-width:100%;min-width:0;height:auto;aspect-ratio:16/9;background:var(--soft);object-fit:contain}
 .demo-player figcaption{margin:14px auto 0;max-width:62ch;font-size:15px;line-height:1.45;color:var(--ink2)}
-.dl-watch{margin:-6px 0 26px;font-size:16px;color:var(--ink2);max-width:62ch}
-.dl-watch a,.how-notes a{font-weight:500;color:var(--ink);box-shadow:inset 0 -1px 0 var(--gold-d);padding-bottom:1px}
-.dl-watch a:hover,.how-notes a:hover{color:var(--gold-d)}
-
-/* ---- Raven download section (7-day trial) ---- */
-.dl{background:var(--soft)}
-.dl-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:start}
-.dl-eyebrow{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-d);margin:0 0 12px}
-.dl h2{max-width:none;margin-bottom:18px}
-.dl-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin:8px 0 34px}
-.dl-btn{gap:10px;height:56px;padding:0 30px;font-size:18px}
-.dl-btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.dl-meta{color:var(--ink2);font-size:15px}
-.dl-h3{font-size:22px;font-weight:500;letter-spacing:-.01em;margin:0 0 14px}
-.dl-steps{margin:0 0 16px;padding:0;list-style:none;counter-reset:s;display:grid;gap:12px;max-width:60ch}
-.dl-steps li{counter-increment:s;position:relative;padding:14px 18px 14px 58px;background:#fff;border:1px solid var(--line);border-radius:14px;font-size:16.5px;line-height:1.45;color:var(--ink)}
-.dl-steps li::before{content:counter(s);position:absolute;left:16px;top:13px;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font-weight:600;font-size:14px;display:grid;place-items:center}
-.dl-steps em,.dl-small em{font-style:normal;font-weight:600}
-.dl-steps code{font-size:14px;background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
-.dl-small{color:var(--ink2);font-size:14.5px;margin:0;max-width:62ch}
-.dl-side{display:grid;gap:14px}
-.dl-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px}
-.dl-card h3{font-size:17px;font-weight:600;margin:0 0 8px}
-.dl-card p,.dl-card li{color:var(--ink2);font-size:15px;line-height:1.5;margin:0 0 8px}
-.dl-card ul{margin:0;padding-left:18px}
-.dl-card p:last-child{margin-bottom:0}
-.dl-note{background:var(--gold-l);border-color:rgba(201,162,39,.45)}
-.dl-note p{color:#3A3424}
-@media (max-width:900px){.dl-grid{grid-template-columns:1fr;gap:28px}.dl-btn{width:100%}}
-
-/* Mac download row (Apple Silicon / Intel) */
-.dl-actions:has(+ .dl-mac){margin-bottom:18px}
-.dl-mac{gap:12px 14px}
-.dl-mac-label{flex-basis:100%;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
-.dl-btn-mac{height:48px;padding:0 22px;font-size:16px;background:#fff;color:var(--navy);border:1.5px solid var(--navy);font-weight:600}
-.dl-btn-mac:hover{background:var(--navy);color:#fff}
-.dl-mac .dl-meta{flex-basis:100%;font-size:14.5px}
-.dl-mac .dl-meta em{font-style:normal;font-weight:600}
-.dl-small + .dl-h3{margin-top:30px}
-@media (max-width:600px){.dl-btn-mac{flex:1 1 100%;justify-content:center}}
+.how-notes a,.faq-item a{font-weight:500;color:var(--ink);box-shadow:inset 0 -1px 0 var(--gold-d);padding-bottom:1px}
+.how-notes a:hover,.faq-item a:hover{color:var(--gold-d)}
