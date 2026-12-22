@@ -44,6 +44,13 @@
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "877ee4e3719e4d269cfd5c990541150b"}'></script><!-- End Cloudflare Web Analytics -->
+<style>
+/* AI Risk Check nav tab: set off from the other links by a thin divider */
+.links a.nav-risk{white-space:nowrap;position:relative;margin-left:13px}
+.links a.nav-risk::before{content:"";position:absolute;left:-10px;top:9px;bottom:9px;width:1px;background:var(--line,#ddd)}
+.links a.nav-risk.current{color:var(--ink);background:var(--soft)}
+@media(max-width:980px){.links a.nav-risk{margin:8px 0 0;border-top:1px solid var(--line,#ddd);border-radius:0;padding-top:16px}.links a.nav-risk::before{display:none}}
+</style>
 </head>
 <body>
 <header class="nav" id="nav">
@@ -55,6 +62,7 @@
       <a href="/#how-it-works">How It Works</a>
       <a href="/team/">Team</a>
       <a href="/early-access/" class="current" aria-current="page">Contact</a>
+      <a class="nav-risk" href="/will-ai-take-my-job/">AI Risk Check</a>
     </nav>
     <div class="nav-right">
       <a class="btn btn-dark btn-sm" href="#join">Join the Waitlist</a>
@@ -119,7 +127,7 @@
   <div class="wrap foot-top">
     <div class="foot-brand"><img src="/images/logo.png" alt="BCI"></div>
     <div class="foot-cols">
-      <div><h4>Pages</h4><a href="/about/">About</a><a href="/automation/">Raven Automation</a><a href="/#how-it-works">How It Works</a><a href="/team/">Team</a><a href="/early-access/">Contact</a><a href="/will-ai-take-my-job/">AI Job Calculator</a></div>
+      <div><h4>Pages</h4><a href="/about/">About</a><a href="/automation/">Raven Automation</a><a href="/#how-it-works">How It Works</a><a href="/team/">Team</a><a href="/early-access/">Contact</a></div>
       <div><h4>Follow</h4>
         <div class="socials">
           <a href="https://www.instagram.com/bcicapital/" target="_blank" rel="noopener" aria-label="BCI on Instagram"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" class="f"/></svg></a>

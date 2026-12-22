@@ -45,13 +45,17 @@
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "877ee4e3719e4d269cfd5c990541150b"}'></script><!-- End Cloudflare Web Analytics -->
+<style>
+nav .menu a.nav-risk{margin-left:10px;border-left:1px solid var(--line2,#ddd);padding-left:18px}
+@media(max-width:860px){nav .menu a.nav-risk{margin:8px 0 0;border-left:0;border-top:1px solid var(--line2,#ddd);padding:14px 13px 8px}}
+</style>
 </head>
 <body>
 <header><div class="wrap nav">
  <a class="logo" href="/" aria-label="BCI home"><img class="logo-img" alt="BCI" src="/images/logo.png"></a>
  <nav>
   <button id="tg" type="button" aria-label="Menu" aria-expanded="false" onclick="var m=document.getElementById('mn');var o=m.classList.toggle('open');this.setAttribute('aria-expanded', o?'true':'false')">☰</button>
-  <div class="menu" id="mn"><a class="l" href="/about/">About</a><a class="l" href="/automation/">Raven Automation</a><a class="l active" href="/our-model/" aria-current="page">Our Model</a><a class="l" href="/team/">Team</a><a class="btn primary" href="/early-access/">Join the Waitlist</a></div>
+  <div class="menu" id="mn"><a class="l" href="/about/">About</a><a class="l" href="/automation/">Raven Automation</a><a class="l active" href="/our-model/" aria-current="page">Our Model</a><a class="l" href="/team/">Team</a><a class="l nav-risk" href="/will-ai-take-my-job/">AI Risk Check</a><a class="btn primary" href="/early-access/">Join the Waitlist</a></div>
  </nav>
 </div></header>
 <main>
@@ -107,7 +111,7 @@
 </main>
 <footer><div class="wrap f">
  <div><img class="logo-img" alt="BCI" src="/images/logo.png"><br>Not Wall Street. Main Street.<br>Open-sourcing the entire US economy, with practical automation and employee ownership. Built to stay independent.</div>
- <div><a href="/early-access/">Join the Waitlist</a><br><a href="/will-ai-take-my-job/">AI Job Calculator</a><br>© 2026 BCI</div>
+ <div><a href="/early-access/">Join the Waitlist</a><br>© 2026 BCI</div>
 </div></footer>
 
 </body>

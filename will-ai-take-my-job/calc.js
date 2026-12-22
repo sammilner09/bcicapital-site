@@ -13,7 +13,7 @@
 
   function load() {
     if (data) return Promise.resolve(data);
-    if (!loading) loading = fetch('/will-ai-take-my-job/jobs.json').then(function (r) {
+    if (!loading) loading = fetch('/will-ai-take-my-job/jobs.json?v=2').then(function (r) {
       if (!r.ok) throw new Error('jobs.json ' + r.status);
       return r.json();
     }).then(function (d) {
@@ -38,7 +38,7 @@
   function fromAlias(a, typed) {
     if (a[1] !== null && a[1] !== undefined) return { kind: 'occ', i: a[1], label: a[0] };
     var g = a[2];
-    if (data.groups[g] !== undefined) return { kind: 'group', group: g, label: a[0], score: data.groups[g] };
+    if (data.groups[g] !== undefined) return { kind: 'group', group: g, label: a[0], score: boost(data.groups[g]) };
     return null;
   }
 
@@ -111,6 +111,10 @@
     if (n >= 0) input.setAttribute('aria-activedescendant', 'jobOpt' + n);
   }
 
+  // BCI adds +10 points to the O*NET 30.1 baseline to account for future humanoid robotics, capped at 100.
+  var BCI_ADJUST = 10;
+  function boost(s) { return Math.min(100, s + BCI_ADJUST); }
+
   function tier(s) {
     if (s >= 75) return { key: 'high', name: 'High exposure', verdict: 'Most of this job is computer, paperwork and information work. That is the work AI handles most easily.' };
     if (s >= 55) return { key: 'mid', name: 'Moderate exposure', verdict: 'A big share of this job is computer and information work, mixed with people or hands-on tasks AI handles less easily.' };
@@ -135,7 +139,7 @@
     var score, label, sub = '', deskVals = null, handsVals = null;
     if (res.kind === 'occ') {
       var o = data.occs[res.i];
-      score = o[2]; label = res.label || o[1];
+      score = boost(o[2]); label = res.label || o[1];
       if (norm(label) !== norm(o[1])) sub = 'O*NET occupation: ' + o[1] + ' (' + o[0] + ')'; else sub = 'O*NET occupation code ' + o[0];
       deskVals = o.slice(3, 9); handsVals = o.slice(9, 15);
     } else if (res.kind === 'group') {
@@ -236,7 +240,7 @@
     b.addEventListener('click', function () {
       load().then(function () {
         var c = b.getAttribute('data-cat'), q = input.value.trim();
-        show({ kind: 'cat', score: data.cats[c].median, n: data.cats[c].n, label: (q ? q + ': ' : '') + CAT_LABEL[c] });
+        show({ kind: 'cat', score: boost(data.cats[c].median), n: data.cats[c].n, label: (q ? q + ': ' : '') + CAT_LABEL[c] });
       }).catch(function () {});
     });
   });
