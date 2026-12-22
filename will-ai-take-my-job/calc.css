@@ -76,9 +76,8 @@
 .task-col li:before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:50%;background:var(--gold)}
 .task-col:nth-child(2) li:before{background:var(--navy)}
 .task-col li b{font-weight:500;color:var(--ink)}
-.method{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}
-.method summary{cursor:pointer;font-weight:500;color:var(--ink)}
-.method p{color:var(--ink2);font-size:14.5px;margin:12px 0 0}
+.method-note{margin:14px 4px 0;text-align:center;font-size:0.8rem;font-style:italic;line-height:1.5;color:#6B7385}
+.method-note em{font-style:italic}
 
 /* dual conversion */
 .next{background:var(--soft);padding-top:88px}
