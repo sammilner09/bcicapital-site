@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>About | BCI: We buy companies for the people</title>
-<meta name="description" content="AI is taking jobs. BCI is built to buy proven, high-profit, risk-managed businesses and opens the path for the people who do the work to own a stake. Our north star: open-sourcing the entire US economy.">
+<meta name="description" content="How BCI Capital and Raven Automation began: we watched our own internal operating system replace work we used to do ourselves, and set out to put ownership in the hands of employees.">
 <meta property="og:title" content="About | BCI: We buy companies for the people">
-<meta property="og:description" content="BCI buys companies for the people. Our north star: open-sourcing the entire US economy.">
-<link rel="icon" type="image/png" href="/images/favicon.png">
+<meta property="og:description" content="How BCI Capital and Raven Automation began, and why we put ownership in the hands of employees.">
+<link rel="icon" type="image/svg+xml" href="/images/bci-chamfer-favicon.svg?v=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/about-v2/about.css">
@@ -44,17 +44,37 @@
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "877ee4e3719e4d269cfd5c990541150b"}'></script><!-- End Cloudflare Web Analytics -->
+<style>
+/* About origin story */
+.hero .eyebrow-story{font-size:15px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-d,#9a7a1a);margin:0 auto 22px}
+.origin-story p{max-width:60ch}
+.origin-story a:not(.why-link a){color:inherit;border-bottom:1px solid var(--gold,#C9A227)}
+.origin-story .why-link{margin-top:22px}
+/* AI Risk Check nav tab: set off from the other links by a thin divider */
+.links a.nav-risk{white-space:nowrap;position:relative;margin-left:13px}
+.links a.nav-risk::before{content:"";position:absolute;left:-10px;top:9px;bottom:9px;width:1px;background:var(--line,#ddd)}
+.links a.nav-risk.current{color:var(--ink);background:var(--soft)}
+@media(max-width:980px){.links a.nav-risk{margin:8px 0 0;border-top:1px solid var(--line,#ddd);border-radius:0;padding-top:16px}.links a.nav-risk::before{display:none}}
+/* BCI Raise Chamfer logo + "BCI" wordmark */
+.bci-lockup{display:inline-flex;align-items:center;gap:9px;text-decoration:none}
+.bci-lockup .bci-mark{height:32px;width:auto;display:block}
+.bci-word{font-family:"Outfit",system-ui,sans-serif;font-weight:750;font-size:25px;letter-spacing:-.02em;line-height:1;color:#0F1623}
+.foot-brand .bci-lockup .bci-mark{height:36px}.foot-brand .bci-word{font-size:28px}
+.hero-brand .bci-mark{height:28px;width:auto}
+@media(max-width:980px){.brand.bci-lockup .bci-mark{height:28px}.brand.bci-lockup .bci-word{font-size:22px}.hero-brand .bci-mark{height:24px}}
+</style>
 </head>
 <body>
 <header class="nav" id="nav">
   <div class="nav-in">
-    <a class="brand" href="/" aria-label="BCI home"><img src="/images/logo.png" alt="BCI"></a>
+    <a class="brand bci-lockup" href="/" aria-label="BCI home"><img class="bci-mark" src="/images/bci-chamfer-mark.svg?v=1" alt="" width="74" height="112"><span class="bci-word">BCI</span></a>
     <nav class="links" id="links">
       <a href="/about/" class="current" aria-current="page">About</a>
       <a href="/automation/">Raven Automation</a>
       <a href="/#how-it-works">How It Works</a>
       <a href="/team/">Team</a>
       <a href="/early-access/">Contact</a>
+      <a class="nav-risk" href="/will-ai-take-my-job/">AI Risk Check</a>
     </nav>
     <div class="nav-right">
       <a class="btn btn-dark btn-sm" href="#waitlist">Join the Waitlist</a>
@@ -66,13 +86,12 @@
 <main>
   <section class="hero">
     <div class="hero-in">
-      <div class="hero-brand"><img src="/about-v2/logo-icon.png" alt=""><span>BCI Capital</span></div>
+      <div class="hero-brand"><img class="bci-mark" src="/images/bci-chamfer-mark.svg?v=1" alt="" width="74" height="112"><span>BCI Capital</span></div>
+      <p class="eyebrow-story">Our story</p>
       <h1>Give ownership to the people who build a company.</h1>
-      <p class="sub">AI is taking jobs. BCI is built to buy proven, high-profit, risk-managed physical-work businesses, strengthen them, and build a planned path for the people who do the work to own a stake through an employee-owned ESOP.</p>
-      <p class="lead-p">We buy companies for the people. As AI takes desk jobs, the people who build a company can share in what it creates, and own where they work.</p>
       <div class="cta-row">
         <a class="btn btn-dark" href="#waitlist">Join the Waitlist</a>
-        <a class="btn btn-light" href="#who-we-are">Who we are</a>
+        <a class="btn btn-light" href="#our-story">Read our story</a>
       </div>
       <div class="hero-art" aria-hidden="true">
         <svg class="shop" viewBox="0 0 520 200" fill="none">
@@ -100,13 +119,14 @@
     </div>
   </section>
 
-  <section class="section" id="who-we-are">
+  <section class="section" id="our-story">
     <div class="wrap story">
-      <div class="story-copy reveal">
+      <div class="story-copy reveal origin-story">
         <span class="rule"></span>
-        <h2>Who we are</h2>
-        <p>BCI keeps the shop in town and future-proofs how it runs.</p>
-        <p class="desk-more">A good business stays useful. The value it creates belongs with the people who built it.</p>
+        <h2>How BCI Capital and Raven Automation began</h2>
+        <p>We didn't learn about automation wiping out jobs from headlines or famous names — we saw it happen to our own work. When we started BCI Capital to acquire businesses, we built an internal operating system to run our own company and automate our own jobs. Watching how fast that system replaced work we used to do ourselves made one thing undeniable: these tools are going to decimate jobs across the board, and it won't stop.</p>
+        <p>That gave us our True North: open-source the U.S. economy so everybody has skin in the game. If automation is going to do more of the work, the only way to survive is if you own the company — so we buy businesses and put ownership in the hands of the employees. And the internal operating system we built to run our own company? That became <a href="/automation/">Raven Automation</a>, the product we now sell to help other companies run stronger too.</p>
+        <p class="why-link"><a href="/automation/">Meet Raven Automation <span>&rarr;</span></a></p>
       </div>
       <div class="story-art reveal">
         <div class="mark" aria-hidden="true">
@@ -116,108 +136,6 @@
             <circle cx="60" cy="52" r="6" fill="#C9A227"/>
           </svg>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section band-soft" id="what-we-do">
-    <div class="wrap">
-      <div class="story">
-        <div class="story-copy reveal">
-          <span class="rule"></span>
-          <h2>What we do</h2>
-          <p>BCI buys and grows high-profit, risk-managed businesses and builds the path to employee ownership.</p>
-          <p>AI is coming for the paperwork, scheduling and billing jobs. Raven Automation, the AI we put to work for our people, takes that work on, so the people focus on the work that matters.</p>
-          <p class="jobs-note"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg>Automation supports our people. We don't automate jobs away.</p>
-        </div>
-        <div class="story-art reveal">
-          <div class="mark" aria-hidden="true">
-            <svg viewBox="0 0 120 120" fill="none">
-              <rect x="22" y="28" width="76" height="16" rx="4" stroke="#0F1623" stroke-width="3.2"/>
-              <rect x="22" y="52" width="52" height="16" rx="4" stroke="#0F1623" stroke-width="3.2"/>
-              <rect x="22" y="76" width="64" height="16" rx="4" fill="#C9A227" stroke="#C9A227" stroke-width="3.2"/>
-            </svg>
-          </div>
-        </div>
-      </div>
-      <div class="path-wrap reveal">
-        <ol class="path" id="path">
-          <li>
-            <span class="dot"></span>
-            <span class="n">Step 1</span>
-            <h3>Find</h3>
-            <p>We look for high-profit, risk-managed businesses built to last.</p>
-          </li>
-          <li>
-            <span class="dot"></span>
-            <span class="n">Step 2</span>
-            <h3>Improve</h3>
-            <p>We strengthen how the business runs, including routine back-office work.</p>
-          </li>
-          <li>
-            <span class="dot"></span>
-            <span class="n">Step 3</span>
-            <h3>Path to employee ownership</h3>
-            <p>We build the path for the people who do the work to hold a stake.</p>
-          </li>
-        </ol>
-      </div>
-    </div>
-  </section>
-
-  <section class="why" id="why">
-    <canvas id="whyParticles" aria-hidden="true"></canvas>
-    <div class="why-in">
-      <div class="reveal">
-        <span class="rule"></span>
-        <h2>Why we do it</h2>
-        <p>Our north star: open-sourcing the entire US economy. When the people who do the work own the companies they build, the country moves forward together.</p>
-        <p class="desk-more">We plan for BCI to stay private, and never go public, so this mission stays with the people who started it.</p>
-        <blockquote class="mission">
-          <p>BCI exists to give ownership to the people who build a company, alongside its owners and investors. We buy companies for the people: we acquire and grow businesses so the people who do the work have a path to become shareholders. When the people who do the work own part of what they create, America moves forward, united by shared purpose and shared ownership.</p>
-        </blockquote>
-        <p class="examples">Well-known employee-owned companies include Publix, Hy-Vee, and SCHEELS.</p>
-        <ul class="company-logos">
-          <li>
-            <img src="/assets/logos/publix.svg" alt="Publix" width="216" height="216">
-            <span aria-hidden="true">Publix</span>
-          </li>
-          <li>
-            <img src="/assets/logos/hy-vee.svg" alt="Hy-Vee" width="150" height="52">
-          </li>
-          <li>
-            <img src="/assets/logos/scheels.svg" alt="SCHEELS" width="322" height="72">
-          </li>
-        </ul>
-        <p class="logo-disclaimer">Company names and logos are trademarks of their respective owners, shown for identification. None of these companies is associated with, sponsored by, or endorses BCI.</p>
-        <p class="cite">72% of respondents would prefer to work for an employee-owned company (General Social Survey 2018, analyzed by Rutgers University and funded by the Employee Ownership Foundation). This is a general public finding, not a result from BCI.</p>
-        <p class="why-link"><a href="/our-model/">Read Our Model <span>&rarr;</span></a></p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section band-shift" id="values">
-    <div class="wrap">
-      <div class="reveal">
-        <span class="rule"></span>
-        <h2>What we stand for</h2>
-      </div>
-      <div class="values">
-        <article class="value reveal">
-          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V7l8-4z"/></svg></div>
-          <h3>Independence</h3>
-          <p>We plan for BCI to stay private, and never go public, so this mission can't be steered away.</p>
-        </article>
-        <article class="value reveal">
-          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="9" r="3"/><circle cx="16" cy="10" r="2.4"/><path d="M4.5 19c.6-3 2.6-4.6 5-4.6s4.4 1.6 5 4.6"/><path d="M15 15.2c2.2-.2 3.8 1.1 4.4 3.8"/></svg></div>
-          <h3>Employee ownership</h3>
-          <p>We build the path for the people who do the work to hold a stake, on top of a paycheck.</p>
-        </article>
-        <article class="value reveal">
-          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="3"/><path d="M8 10h8M8 14h5"/></svg></div>
-          <h3>Practical automation</h3>
-          <p>AI is coming for routine back-office jobs. Raven takes that work on for the team. We don't automate jobs away.</p>
-        </article>
       </div>
     </div>
   </section>
@@ -274,7 +192,7 @@
           </div>
           <p class="form-status" role="status" aria-live="polite"></p>
         </form>
-        <p class="form-note">Get updates on employee-owned ESOPs from BCI. Updates only&mdash;not an offer to sell or a solicitation of an offer to buy any security. No money or investment commitment is being solicited.</p>
+        <p class="form-note">Get updates on employee ownership from BCI. Updates only&mdash;not an offer to sell or a solicitation of an offer to buy any security. No money or investment commitment is being solicited.</p>
       </div>
     </div>
   </section>
@@ -282,9 +200,9 @@
 
 <footer class="foot" id="site-footer">
   <div class="wrap foot-top">
-    <div class="foot-brand"><img src="/images/logo.png" alt="BCI"></div>
+    <div class="foot-brand"><span class="bci-lockup" role="img" aria-label="BCI"><img class="bci-mark" src="/images/bci-chamfer-mark.svg?v=1" alt="" width="74" height="112"><span class="bci-word" aria-hidden="true">BCI</span></span></div>
     <div class="foot-cols">
-      <div><h4>Pages</h4><a href="/about/">About</a><a href="/automation/">Raven Automation</a><a href="/#how-it-works">How It Works</a><a href="/team/">Team</a><a href="/early-access/">Contact</a><a href="/will-ai-take-my-job/">AI Job Calculator</a></div>
+      <div><h4>Pages</h4><a href="/about/">About</a><a href="/automation/">Raven Automation</a><a href="/#how-it-works">How It Works</a><a href="/team/">Team</a><a href="/early-access/">Contact</a></div>
       <div><h4>Follow</h4>
         <div class="socials">
           <a href="https://www.instagram.com/bcicapital/" target="_blank" rel="noopener" aria-label="BCI on Instagram"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" class="f"/></svg></a>

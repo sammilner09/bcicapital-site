@@ -15,11 +15,11 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Will AI Take My Job? Free AI Job Risk Calculator | BCI">
 <meta name="twitter:description" content="Is your job safe from AI? Check your score in 15 seconds.">
-<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="icon" type="image/svg+xml" href="/images/bci-chamfer-favicon.svg?v=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/early-access-v2/waitlist.css">
-<link rel="stylesheet" href="/will-ai-take-my-job/calc.css">
+<link rel="stylesheet" href="/will-ai-take-my-job/calc.css?v=2">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -72,17 +72,32 @@
 }
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "877ee4e3719e4d269cfd5c990541150b"}'></script><!-- End Cloudflare Web Analytics -->
+<style>
+/* AI Risk Check nav tab: set off from the other links by a thin divider */
+.links a.nav-risk{white-space:nowrap;position:relative;margin-left:13px}
+.links a.nav-risk::before{content:"";position:absolute;left:-10px;top:9px;bottom:9px;width:1px;background:var(--line,#ddd)}
+.links a.nav-risk.current{color:var(--ink);background:var(--soft)}
+@media(max-width:980px){.links a.nav-risk{margin:8px 0 0;border-top:1px solid var(--line,#ddd);border-radius:0;padding-top:16px}.links a.nav-risk::before{display:none}}
+/* BCI Raise Chamfer logo + "BCI" wordmark */
+.bci-lockup{display:inline-flex;align-items:center;gap:9px;text-decoration:none}
+.bci-lockup .bci-mark{height:32px;width:auto;display:block}
+.bci-word{font-family:"Outfit",system-ui,sans-serif;font-weight:750;font-size:25px;letter-spacing:-.02em;line-height:1;color:#0F1623}
+.foot-brand .bci-lockup .bci-mark{height:36px}.foot-brand .bci-word{font-size:28px}
+.hero-brand .bci-mark{height:28px;width:auto}
+@media(max-width:980px){.brand.bci-lockup .bci-mark{height:28px}.brand.bci-lockup .bci-word{font-size:22px}.hero-brand .bci-mark{height:24px}}
+</style>
 </head>
 <body>
 <header class="nav" id="nav">
   <div class="nav-in">
-    <a class="brand" href="/" aria-label="BCI home"><img src="/images/logo.png" alt="BCI"></a>
+    <a class="brand bci-lockup" href="/" aria-label="BCI home"><img class="bci-mark" src="/images/bci-chamfer-mark.svg?v=1" alt="" width="74" height="112"><span class="bci-word">BCI</span></a>
     <nav class="links" id="links">
       <a href="/about/">About</a>
       <a href="/automation/">Raven Automation</a>
       <a href="/#how-it-works">How It Works</a>
       <a href="/team/">Team</a>
       <a href="/early-access/">Contact</a>
+      <a class="nav-risk current" href="/will-ai-take-my-job/" aria-current="page">AI Risk Check</a>
     </nav>
     <div class="nav-right">
       <a class="btn btn-dark btn-sm" href="/early-access/#join">Join the Waitlist</a>
@@ -94,7 +109,7 @@
 <main>
   <section class="hero calc-hero">
     <div class="hero-in">
-      <div class="hero-brand"><img src="/about-v2/logo-icon.png" alt=""><span>AI Job Safety Calculator</span></div>
+      <div class="hero-brand"><img class="bci-mark" src="/images/bci-chamfer-mark.svg?v=1" alt="" width="74" height="112"><span>AI Job Safety Calculator</span></div>
       <h1>Is your job safe from AI? Check your score in 15 seconds.</h1>
       <p class="sub">Will AI take my job? Type your job title or tap one below. You get a blunt AI exposure score based on the tasks in your job.</p>
 
@@ -217,10 +232,11 @@
               <ul id="humanTasks"></ul>
             </div>
           </div>
-          <details class="method">
+          <details class="method" open>
             <summary>How this score is calculated</summary>
             <p>This is a <strong>task-exposure estimate based on public BLS/O*NET task categories</strong>. It uses the importance ratings (1 to 5) that workers and analysts give to O*NET Generalized Work Activities for each occupation, from the O*NET 30.1 Database (December 2025 release, sponsored by the U.S. Department of Labor).</p>
             <p>We average six computer and information activities (Working with Computers; Processing Information; Documenting/Recording Information; Evaluating Information to Determine Compliance with Standards; Performing Administrative Activities; Analyzing Data or Information) and six hands-on, physical and care activities (Performing General Physical Activities; Handling and Moving Objects; Assisting and Caring for Others; Repairing and Maintaining Mechanical Equipment; Operating Vehicles, Mechanized Devices, or Equipment; Inspecting Equipment, Structures, or Materials). The score is the computer-and-information share of those two averages, scaled to 0&ndash;100.</p>
+            <p><strong>BCI adds +10 points to the O*NET 30.1 baseline</strong> to account for future humanoid robotics (scores are capped at 100). The O*NET data itself does not include this adjustment.</p>
             <p>It measures how much of the work is the kind AI handles easily. It is not a prediction that any specific job will be eliminated, and it is not a government forecast.</p>
           </details>
         </div>
@@ -237,7 +253,7 @@
         <article class="duo-card duo-capital" id="capital-updates">
           <p class="eyebrow">For earners</p>
           <h3>Get on the owning side.</h3>
-          <p class="duo-copy">Worried about AI taking your job? The most durable seat is on the owning side. Follow BCI as we work to acquire physical-work businesses, scale them with AI, and build a planned path to transition them to employee-owned ESOPs.</p>
+          <p class="duo-copy">Worried about AI taking your job? The most durable seat is on the owning side. Follow BCI as we work to acquire companies, strengthen them with AI, and transition them to employee ownership.</p>
           <form class="duo-form" data-contact-source="website-ai-job-calc-updates">
             <input type="hidden" name="interest" value="Early access updates">
             <div aria-hidden="true" class="hp"><label for="capWebsite">Leave this field empty</label><input id="capWebsite" name="website" type="text" tabindex="-1" autocomplete="off"></div>
@@ -255,7 +271,7 @@
         <article class="duo-card duo-seller" id="sell-to-bci">
           <p class="eyebrow">For business owners</p>
           <h3>Sell to BCI while your business is strong.</h3>
-          <p class="duo-copy">Own a physical-work business? Buyers are paying close attention to how companies handle AI, and most owners wait too long to plan an exit. Sell to BCI while your business is strong&mdash;we plan to modernize operations with AI, keep it local, and build the path to sell it to your crew as an ESOP.</p>
+          <p class="duo-copy">Own a physical business? Buyers are paying close attention to how companies handle AI, and most owners wait too long to plan an exit. Sell to BCI while your business is strong&mdash;we plan to modernize operations with AI, keep it local, and build the path to sell it to your crew as an ESOP.</p>
           <form class="duo-form" data-contact-source="website-ai-job-calc-seller">
             <input type="hidden" name="interest" value="Selling my business">
             <div aria-hidden="true" class="hp"><label for="sellWebsite">Leave this field empty</label><input id="sellWebsite" name="website" type="text" tabindex="-1" autocomplete="off"></div>
@@ -288,9 +304,9 @@
 
 <footer class="foot" id="site-footer">
   <div class="wrap foot-top">
-    <div class="foot-brand"><img src="/images/logo.png" alt="BCI"><p class="foot-tag">Open-sourcing the entire US economy.</p></div>
+    <div class="foot-brand"><span class="bci-lockup" role="img" aria-label="BCI"><img class="bci-mark" src="/images/bci-chamfer-mark.svg?v=1" alt="" width="74" height="112"><span class="bci-word" aria-hidden="true">BCI</span></span><p class="foot-tag">Open-sourcing the entire US economy.</p></div>
     <div class="foot-cols">
-      <div><h4>Pages</h4><a href="/about/">About</a><a href="/automation/">Raven Automation</a><a href="/#how-it-works">How It Works</a><a href="/team/">Team</a><a href="/early-access/">Contact</a><a href="/will-ai-take-my-job/">AI Job Calculator</a></div>
+      <div><h4>Pages</h4><a href="/about/">About</a><a href="/automation/">Raven Automation</a><a href="/#how-it-works">How It Works</a><a href="/team/">Team</a><a href="/early-access/">Contact</a></div>
       <div><h4>Follow</h4>
         <div class="socials">
           <a href="https://www.instagram.com/bcicapital/" target="_blank" rel="noopener" aria-label="BCI on Instagram"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" class="f"/></svg></a>
@@ -306,6 +322,6 @@
 </footer>
 <script src="/assets/contact-form.js"></script>
 <script src="/about-v2/about.js"></script>
-<script src="/will-ai-take-my-job/calc.js" defer></script>
+<script src="/will-ai-take-my-job/calc.js?v=2" defer></script>
 </body>
 </html>
