@@ -10,7 +10,7 @@
 <meta property="og:site_name" content="BCI">
 <meta property="og:url" content="https://bcicapital.io/will-ai-take-my-job/">
 <meta property="og:title" content="Will AI Take My Job? Free AI Job Risk Calculator | BCI">
-<meta property="og:description" content="Is your job safe from AI? Check your score in 15 seconds. A task-exposure estimate built on public O*NET work activity data.">
+<meta property="og:description" content="Is your job safe from AI? Check your score in 15 seconds. BCI's unified AI &amp; robotics exposure score, modeled from U.S. O*NET 30.1 occupation task data and AI/robotics capability trajectories.">
 <meta property="og:image" content="https://bcicapital.io/images/logo.png">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Will AI Take My Job? Free AI Job Risk Calculator | BCI">
@@ -33,7 +33,7 @@
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Any (web browser)",
       "browserRequirements": "Requires JavaScript",
-      "description": "Check whether your job is safe from AI. Type your job title to get an AI exposure score based on public O*NET work activity ratings, and see what to do if AI takes your job.",
+      "description": "Check whether your job is safe from AI. Type your job title to get BCI's unified AI & robotics exposure score, modeled from U.S. O*NET 30.1 occupation task data and AI/robotics capability trajectories, and see what to do if AI takes your job.",
       "isAccessibleForFree": true,
       "publisher": {"@type": "Organization", "name": "BCI", "url": "https://bcicapital.io/"}
     },
@@ -44,12 +44,12 @@
         {
           "@type": "Question",
           "name": "Will AI take my job?",
-          "acceptedAnswer": {"@type": "Answer", "text": "It depends on the tasks in your job. Work built on computers, paperwork, records and data analysis is the most exposed to AI. Hands-on, physical and in-person care work is less exposed. This calculator estimates how exposed your job's tasks are using public O*NET work activity ratings. It is an estimate, not a prediction that any specific job will be eliminated."}
+          "acceptedAnswer": {"@type": "Answer", "text": "It depends on the tasks in your job. Work built on computers, paperwork, records and data analysis is the most exposed to AI. Hands-on, physical and in-person care work is less exposed. This calculator gives BCI's unified AI & robotics exposure score for your job, modeled from U.S. O*NET 30.1 occupation task data and AI/robotics capability trajectories. It is an estimate, not a prediction that any specific job will be eliminated."}
         },
         {
           "@type": "Question",
           "name": "Is my job safe from AI?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Type or pick your job title to see your AI exposure score from 0 to 100 and a plain-English breakdown of which tasks AI handles easily and which stay with people. A lower score means more of the job depends on hands-on, physical or caring work."}
+          "acceptedAnswer": {"@type": "Answer", "text": "Type or pick your job title to see your AI & robotics exposure score from 0 to 100 and a plain-English breakdown of which tasks AI handles easily and which stay with people. A lower score means more of the job depends on hands-on, physical or caring work."}
         },
         {
           "@type": "Question",
@@ -59,7 +59,7 @@
         {
           "@type": "Question",
           "name": "How is the AI job risk score calculated?",
-          "acceptedAnswer": {"@type": "Answer", "text": "The score compares how important computer and information work activities are in an occupation with how important hands-on, physical and caring work activities are, using importance ratings from the public O*NET 30.1 Database (U.S. Department of Labor). It is a task-exposure estimate, not a government forecast."}
+          "acceptedAnswer": {"@type": "Answer", "text": "The score is BCI's unified AI & robotics exposure score. It is modeled from U.S. O*NET 30.1 occupation task data (U.S. Department of Labor), comparing how important computer and information work activities are in an occupation with how important hands-on, physical and caring work activities are, together with AI and robotics capability trajectories. It is an estimate, not a government forecast."}
         },
         {
           "@type": "Question",
@@ -200,10 +200,10 @@
     <div class="wrap">
       <div class="result-card">
         <div class="score-side">
-          <p class="eyebrow">AI exposure score</p>
+          <p class="eyebrow">AI &amp; robotics exposure score</p>
           <h2 id="resultJob" class="result-job"></h2>
           <p class="onet-title" id="onetTitle"></p>
-          <div class="gauge" id="gauge" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="AI exposure score">
+          <div class="gauge" id="gauge" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="AI &amp; robotics exposure score">
             <svg viewBox="0 0 200 120" aria-hidden="true">
               <path class="gauge-bg" d="M20 105 A80 80 0 0 1 180 105" pathLength="100"/>
               <path class="gauge-fg" id="gaugeFg" d="M20 105 A80 80 0 0 1 180 105" pathLength="100"/>
@@ -233,10 +233,9 @@
           </div>
           <details class="method" open>
             <summary>How this score is calculated</summary>
-            <p>This is a <strong>task-exposure estimate based on public BLS/O*NET task categories</strong>. It uses the importance ratings (1 to 5) that workers and analysts give to O*NET Generalized Work Activities for each occupation, from the O*NET 30.1 Database (December 2025 release, sponsored by the U.S. Department of Labor).</p>
-            <p>We average six computer and information activities (Working with Computers; Processing Information; Documenting/Recording Information; Evaluating Information to Determine Compliance with Standards; Performing Administrative Activities; Analyzing Data or Information) and six hands-on, physical and care activities (Performing General Physical Activities; Handling and Moving Objects; Assisting and Caring for Others; Repairing and Maintaining Mechanical Equipment; Operating Vehicles, Mechanized Devices, or Equipment; Inspecting Equipment, Structures, or Materials). The score is the computer-and-information share of those two averages, scaled to 0&ndash;100.</p>
-            <p><strong>BCI adds +10 points to the O*NET 30.1 baseline</strong> to account for future humanoid robotics (scores are capped at 100). The O*NET data itself does not include this adjustment.</p>
-            <p>It measures how much of the work is the kind AI handles easily. It is not a prediction that any specific job will be eliminated, and it is not a government forecast.</p>
+            <p>This is <strong>BCI's unified AI &amp; robotics exposure score</strong>. It is modeled from U.S. O*NET 30.1 occupation task data, using the importance ratings (1 to 5) that workers and analysts give to O*NET Generalized Work Activities for each occupation (O*NET 30.1 Database, December 2025 release, sponsored by the U.S. Department of Labor), together with AI and robotics capability trajectories.</p>
+            <p>We average six computer and information activities (Working with Computers; Processing Information; Documenting/Recording Information; Evaluating Information to Determine Compliance with Standards; Performing Administrative Activities; Analyzing Data or Information) and six hands-on, physical and care activities (Performing General Physical Activities; Handling and Moving Objects; Assisting and Caring for Others; Repairing and Maintaining Mechanical Equipment; Operating Vehicles, Mechanized Devices, or Equipment; Inspecting Equipment, Structures, or Materials). These task ratings are combined with AI and robotics capability trajectories to produce a single score on a scale of 0&ndash;100.</p>
+            <p>It measures how exposed the work in a job is to AI and robotics. It is not a prediction that any specific job will be eliminated, and it is not a government forecast.</p>
           </details>
         </div>
       </div>
@@ -292,10 +291,10 @@
     <div class="wrap narrow">
       <p class="eyebrow">FAQ</p>
       <h2 id="faqTitle">Questions about AI and your job</h2>
-      <details open><summary>Will AI take my job?</summary><p>It depends on the tasks in your job. Work built on computers, paperwork, records and data analysis is the most exposed to AI. Hands-on, physical and in-person care work is less exposed. This calculator estimates how exposed your job's tasks are using public O*NET work activity ratings. It is an estimate, not a prediction that any specific job will be eliminated.</p></details>
-      <details><summary>Is my job safe from AI?</summary><p>Type or pick your job title to see your AI exposure score from 0 to 100 and a plain-English breakdown of which tasks AI handles easily and which stay with people. A lower score means more of the job depends on hands-on, physical or caring work.</p></details>
+      <details open><summary>Will AI take my job?</summary><p>It depends on the tasks in your job. Work built on computers, paperwork, records and data analysis is the most exposed to AI. Hands-on, physical and in-person care work is less exposed. This calculator gives BCI's unified AI &amp; robotics exposure score for your job, modeled from U.S. O*NET 30.1 occupation task data and AI/robotics capability trajectories. It is an estimate, not a prediction that any specific job will be eliminated.</p></details>
+      <details><summary>Is my job safe from AI?</summary><p>Type or pick your job title to see your AI &amp; robotics exposure score from 0 to 100 and a plain-English breakdown of which tasks AI handles easily and which stay with people. A lower score means more of the job depends on hands-on, physical or caring work.</p></details>
       <details><summary>Will AI replace my job, or just change it?</summary><p>AI usually takes over specific tasks before it takes a whole job. Your results show which of your job's tasks AI handles easily, such as processing information, documenting and recording, and administrative work, and which tasks stay human, such as physical work, repairs, and assisting and caring for others.</p></details>
-      <details><summary>How is the AI job risk score calculated?</summary><p>The score compares how important computer and information work activities are in an occupation with how important hands-on, physical and caring work activities are, using importance ratings from the public O*NET 30.1 Database (U.S. Department of Labor). It is a task-exposure estimate, not a government forecast.</p></details>
+      <details><summary>How is the AI job risk score calculated?</summary><p>The score is BCI's unified AI &amp; robotics exposure score. It is modeled from U.S. O*NET 30.1 occupation task data (U.S. Department of Labor), comparing how important computer and information work activities are in an occupation with how important hands-on, physical and caring work activities are, together with AI and robotics capability trajectories. It is an estimate, not a government forecast.</p></details>
       <details><summary>What to do if AI takes my job?</summary><p>Look at which of your tasks AI handles easily and which stay human, build skills around the tasks that stay human, and think about getting on the owning side. BCI buys high-profit, risk-managed businesses and builds a planned path to employee ownership. You can <a href="#capital-updates">join the BCI waitlist</a> for updates. Updates, not investment offers.</p></details>
     </div>
   </section>
@@ -321,6 +320,6 @@
 </footer>
 <script src="/assets/contact-form.js"></script>
 <script src="/about-v2/about.js"></script>
-<script src="/will-ai-take-my-job/calc.js?v=2" defer></script>
+<script src="/will-ai-take-my-job/calc.js?v=3" defer></script>
 </body>
 </html>
