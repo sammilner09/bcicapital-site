@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Will AI Take My Job? Free AI Job Risk Calculator | BCI">
 <meta name="twitter:description" content="Is your job safe from AI? Check your score in 15 seconds.">
-<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="icon" type="image/svg+xml" href="/images/bci-chamfer-favicon.svg?v=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/early-access-v2/waitlist.css">
@@ -78,12 +78,19 @@
 .links a.nav-risk::before{content:"";position:absolute;left:-10px;top:9px;bottom:9px;width:1px;background:var(--line,#ddd)}
 .links a.nav-risk.current{color:var(--ink);background:var(--soft)}
 @media(max-width:980px){.links a.nav-risk{margin:8px 0 0;border-top:1px solid var(--line,#ddd);border-radius:0;padding-top:16px}.links a.nav-risk::before{display:none}}
+/* BCI Raise Chamfer logo + "BCI" wordmark */
+.bci-lockup{display:inline-flex;align-items:center;gap:9px;text-decoration:none}
+.bci-lockup .bci-mark{height:32px;width:auto;display:block}
+.bci-word{font-family:"Outfit",system-ui,sans-serif;font-weight:750;font-size:25px;letter-spacing:-.02em;line-height:1;color:#0F1623}
+.foot-brand .bci-lockup .bci-mark{height:36px}.foot-brand .bci-word{font-size:28px}
+.hero-brand .bci-mark{height:28px;width:auto}
+@media(max-width:980px){.brand.bci-lockup .bci-mark{height:28px}.brand.bci-lockup .bci-word{font-size:22px}.hero-brand .bci-mark{height:24px}}
 </style>
 </head>
 <body>
 <header class="nav" id="nav">
   <div class="nav-in">
-    <a class="brand" href="/" aria-label="BCI home"><img src="/images/logo.png" alt="BCI"></a>
+    <a class="brand bci-lockup" href="/" aria-label="BCI home"><img class="bci-mark" src="/images/bci-chamfer-mark.svg?v=1" alt="" width="74" height="112"><span class="bci-word">BCI</span></a>
     <nav class="links" id="links">
       <a href="/about/">About</a>
       <a href="/automation/">Raven Automation</a>
@@ -102,7 +109,7 @@
 <main>
   <section class="hero calc-hero">
     <div class="hero-in">
-      <div class="hero-brand"><img src="/about-v2/logo-icon.png" alt=""><span>AI Job Safety Calculator</span></div>
+      <div class="hero-brand"><img class="bci-mark" src="/images/bci-chamfer-mark.svg?v=1" alt="" width="74" height="112"><span>AI Job Safety Calculator</span></div>
       <h1>Is your job safe from AI? Check your score in 15 seconds.</h1>
       <p class="sub">Will AI take my job? Type your job title or tap one below. You get a blunt AI exposure score based on the tasks in your job.</p>
 
@@ -297,7 +304,7 @@
 
 <footer class="foot" id="site-footer">
   <div class="wrap foot-top">
-    <div class="foot-brand"><img src="/images/logo.png" alt="BCI"><p class="foot-tag">Open-sourcing the entire US economy.</p></div>
+    <div class="foot-brand"><span class="bci-lockup" role="img" aria-label="BCI"><img class="bci-mark" src="/images/bci-chamfer-mark.svg?v=1" alt="" width="74" height="112"><span class="bci-word" aria-hidden="true">BCI</span></span><p class="foot-tag">Open-sourcing the entire US economy.</p></div>
     <div class="foot-cols">
       <div><h4>Pages</h4><a href="/about/">About</a><a href="/automation/">Raven Automation</a><a href="/#how-it-works">How It Works</a><a href="/team/">Team</a><a href="/early-access/">Contact</a></div>
       <div><h4>Follow</h4>

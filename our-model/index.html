@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="color-scheme" content="light">
-<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="icon" type="image/svg+xml" href="/images/bci-chamfer-favicon.svg?v=1">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Our Model | AI-Resistant Blue-Collar Businesses and Employee Ownership | BCI</title>
-<meta name="description" content="AI is taking jobs. BCI is built to buy AI-resistant physical-work and blue-collar businesses, use AI to strengthen them, and build a planned path to employee ownership, so the people who do the work can own where they work.">
+<meta name="description" content="AI is taking jobs. BCI is built to buy AI-resistant physical and blue-collar businesses, use AI to strengthen them, and build a planned path to employee ownership, so the people who do the work can own where they work.">
 <meta property="og:title" content="Our Model | BCI">
 <meta property="og:description" content="AI is taking jobs. Employee ownership puts the people who do the physical work on the owning side, so they can own where they work.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -48,11 +48,21 @@
 <style>
 nav .menu a.nav-risk{margin-left:10px;border-left:1px solid var(--line2,#ddd);padding-left:18px}
 @media(max-width:860px){nav .menu a.nav-risk{margin:8px 0 0;border-left:0;border-top:1px solid var(--line2,#ddd);padding:14px 13px 8px}}
+/* BCI Raise Chamfer logo + "BCI" wordmark */
+.bci-lockup{display:inline-flex;align-items:center;gap:9px;text-decoration:none}
+.bci-lockup .bci-mark{height:32px;width:auto;display:block}
+.bci-word{font-family:"Archivo",system-ui,sans-serif;font-weight:750;font-size:25px;letter-spacing:-.02em;line-height:1;color:#0F1623}
+.foot-brand .bci-lockup .bci-mark{height:36px}.foot-brand .bci-word{font-size:28px}
+.hero-brand .bci-mark{height:28px;width:auto}
+@media(max-width:980px){.brand.bci-lockup .bci-mark{height:28px}.brand.bci-lockup .bci-word{font-size:22px}.hero-brand .bci-mark{height:24px}}
+.logo.bci-lockup .bci-mark{height:38px}.logo.bci-lockup .bci-word{font-size:28px;font-weight:800}
+footer .bci-lockup.logo-img{display:inline-flex;height:auto;align-items:center}
+footer .bci-lockup.logo-img .bci-mark{height:28px}footer .bci-lockup.logo-img .bci-word{font-size:24px;font-weight:800}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
- <a class="logo" href="/" aria-label="BCI home"><img class="logo-img" alt="BCI" src="/images/logo.png"></a>
+ <a class="logo bci-lockup" href="/" aria-label="BCI home"><img class="bci-mark" src="/images/bci-chamfer-mark.svg?v=1" alt="" width="74" height="112"><span class="bci-word">BCI</span></a>
  <nav>
   <button id="tg" type="button" aria-label="Menu" aria-expanded="false" onclick="var m=document.getElementById('mn');var o=m.classList.toggle('open');this.setAttribute('aria-expanded', o?'true':'false')">☰</button>
   <div class="menu" id="mn"><a class="l" href="/about/">About</a><a class="l" href="/automation/">Raven Automation</a><a class="l active" href="/our-model/" aria-current="page">Our Model</a><a class="l" href="/team/">Team</a><a class="l nav-risk" href="/will-ai-take-my-job/">AI Risk Check</a><a class="btn primary" href="/early-access/">Join the Waitlist</a></div>
@@ -110,7 +120,7 @@ nav .menu a.nav-risk{margin-left:10px;border-left:1px solid var(--line2,#ddd);pa
 
 </main>
 <footer><div class="wrap f">
- <div><img class="logo-img" alt="BCI" src="/images/logo.png"><br>Not Wall Street. Main Street.<br>Open-sourcing the entire US economy, with practical automation and employee ownership. Built to stay independent.</div>
+ <div><span class="bci-lockup logo-img" role="img" aria-label="BCI"><img class="bci-mark" src="/images/bci-chamfer-mark.svg?v=1" alt="" width="74" height="112"><span class="bci-word" aria-hidden="true">BCI</span></span><br>Not Wall Street. Main Street.<br>Open-sourcing the entire US economy, with practical automation and employee ownership. Built to stay independent.</div>
  <div><a href="/early-access/">Join the Waitlist</a><br>© 2026 BCI</div>
 </div></footer>
 
