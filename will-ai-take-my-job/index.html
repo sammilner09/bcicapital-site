@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Will AI Take My Job? Free AI Job Risk Calculator | BCI</title>
+<meta name="description" content="Is my job safe from AI? Use this free AI job risk calculator to check your AI exposure score in 15 seconds, see which tasks AI handles, and learn what to do if AI takes your job.">
+<link rel="canonical" href="https://bcicapital.io/will-ai-take-my-job/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BCI">
+<meta property="og:url" content="https://bcicapital.io/will-ai-take-my-job/">
+<meta property="og:title" content="Will AI Take My Job? Free AI Job Risk Calculator | BCI">
+<meta property="og:description" content="Is your job safe from AI? Check your score in 15 seconds. A task-exposure estimate built on public O*NET work activity data.">
+<meta property="og:image" content="https://bcicapital.io/images/logo.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Will AI Take My Job? Free AI Job Risk Calculator | BCI">
+<meta name="twitter:description" content="Is your job safe from AI? Check your score in 15 seconds.">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/early-access-v2/waitlist.css">
+<link rel="stylesheet" href="/will-ai-take-my-job/calc.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://bcicapital.io/will-ai-take-my-job#app",
+      "name": "AI Job Risk Calculator: Will AI Take My Job?",
+      "alternateName": ["Will AI take my job calculator", "AI job risk calculator"],
+      "url": "https://bcicapital.io/will-ai-take-my-job/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "description": "Check whether your job is safe from AI. Type your job title to get an AI exposure score based on public O*NET work activity ratings, and see what to do if AI takes your job.",
+      "isAccessibleForFree": true,
+      "publisher": {"@type": "Organization", "name": "BCI", "url": "https://bcicapital.io/"}
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bcicapital.io/will-ai-take-my-job#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Will AI take my job?",
+          "acceptedAnswer": {"@type": "Answer", "text": "It depends on the tasks in your job. Work built on computers, paperwork, records and data analysis is the most exposed to AI. Hands-on, physical and in-person care work is less exposed. This calculator estimates how exposed your job's tasks are using public O*NET work activity ratings. It is an estimate, not a prediction that any specific job will be eliminated."}
+        },
+        {
+          "@type": "Question",
+          "name": "Is my job safe from AI?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Type or pick your job title to see your AI exposure score from 0 to 100 and a plain-English breakdown of which tasks AI handles easily and which stay with people. A lower score means more of the job depends on hands-on, physical or caring work."}
+        },
+        {
+          "@type": "Question",
+          "name": "Will AI replace my job, or just change it?",
+          "acceptedAnswer": {"@type": "Answer", "text": "AI usually takes over specific tasks before it takes a whole job. Your results show which of your job's tasks AI handles easily, such as processing information, documenting and recording, and administrative work, and which tasks stay human, such as physical work, repairs, and assisting and caring for others."}
+        },
+        {
+          "@type": "Question",
+          "name": "How is the AI job risk score calculated?",
+          "acceptedAnswer": {"@type": "Answer", "text": "The score compares how important computer and information work activities are in an occupation with how important hands-on, physical and caring work activities are, using importance ratings from the public O*NET 30.1 Database (U.S. Department of Labor). It is a task-exposure estimate, not a government forecast."}
+        },
+        {
+          "@type": "Question",
+          "name": "What to do if AI takes my job?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Look at which of your tasks AI handles easily and which stay human, build skills around the tasks that stay human, and think about getting on the owning side. BCI buys high-profit, risk-managed businesses and builds a planned path to employee ownership. You can join the BCI waitlist for updates. Updates, not investment offers."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "877ee4e3719e4d269cfd5c990541150b"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="/" aria-label="BCI home"><img src="/images/logo.png" alt="BCI"></a>
+    <nav class="links" id="links">
+      <a href="/about/">About</a>
+      <a href="/automation/">Raven Automation</a>
+      <a href="/#how-it-works">How It Works</a>
+      <a href="/team/">Team</a>
+      <a href="/early-access/">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <a class="btn btn-dark btn-sm" href="/early-access/#join">Join the Waitlist</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero calc-hero">
+    <div class="hero-in">
+      <div class="hero-brand"><img src="/about-v2/logo-icon.png" alt=""><span>AI Job Safety Calculator</span></div>
+      <h1>Is your job safe from AI? Check your score in 15 seconds.</h1>
+      <p class="sub">Will AI take my job? Type your job title or tap one below. You get a blunt AI exposure score based on the tasks in your job.</p>
+
+      <form class="job-search" id="jobForm" role="search" autocomplete="off" novalidate>
+        <label class="sr-only" for="jobInput">Your job title</label>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+          <input id="jobInput" name="job" type="text" placeholder="e.g. Accountant, Nurse, Electrician" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="jobList" aria-describedby="searchHint" maxlength="80">
+          <button class="btn btn-dark" type="submit">Check my score</button>
+        </div>
+        <ul class="suggest" id="jobList" role="listbox" aria-label="Matching job titles" hidden></ul>
+        <p class="search-hint" id="searchHint">Searches about 900 U.S. occupations and thousands of job titles from O*NET.</p>
+      </form>
+
+      <div class="picks" aria-label="Common jobs">
+          <button type="button" class="pick" data-code="13-2011.00">Accountant</button>
+          <button type="button" class="pick" data-code="43-3031.00">Bookkeeper</button>
+          <button type="button" class="pick" data-code="43-9021.00">Data Entry Clerk</button>
+          <button type="button" class="pick" data-code="15-1252.00">Software Developer</button>
+          <button type="button" class="pick" data-alias="Financial Analyst">Financial Analyst</button>
+          <button type="button" class="pick" data-code="23-2011.00">Paralegal</button>
+          <button type="button" class="pick" data-code="23-1011.00">Lawyer</button>
+          <button type="button" class="pick" data-code="27-3043.00">Writer</button>
+          <button type="button" class="pick" data-code="27-1024.00">Graphic Designer</button>
+          <button type="button" class="pick" data-code="43-4051.00">Customer Service Rep</button>
+          <button type="button" class="pick" data-code="43-4171.00">Receptionist</button>
+          <button type="button" class="pick" data-code="43-6014.00">Administrative Assistant</button>
+          <button type="button" class="pick" data-code="13-2072.00">Loan Officer</button>
+          <button type="button" class="pick" data-code="13-2053.00">Insurance Underwriter</button>
+          <button type="button" class="pick" data-code="13-1161.00">Marketing Specialist</button>
+          <button type="button" class="pick" data-code="13-1071.00">HR Specialist</button>
+          <button type="button" class="pick" data-code="43-3051.00">Payroll Clerk</button>
+          <button type="button" class="pick" data-code="43-3021.00">Billing Clerk</button>
+          <button type="button" class="pick" data-code="13-2082.00">Tax Preparer</button>
+          <button type="button" class="pick" data-code="27-3041.00">Editor</button>
+          <button type="button" class="pick" data-code="27-3091.00">Translator</button>
+          <button type="button" class="pick" data-code="15-1254.00">Web Developer</button>
+          <button type="button" class="pick" data-code="13-1031.00">Claims Adjuster</button>
+          <button type="button" class="pick" data-code="41-9041.00">Telemarketer</button>
+          <button type="button" class="pick" data-code="29-1141.00">Registered Nurse</button>
+          <button type="button" class="pick" data-code="25-2021.00">Teacher</button>
+          <button type="button" class="pick" data-code="29-1051.00">Pharmacist</button>
+          <button type="button" class="pick" data-code="41-9022.00">Real Estate Agent</button>
+          <button type="button" class="pick" data-code="41-2031.00">Retail Salesperson</button>
+          <button type="button" class="pick" data-code="41-2011.00">Cashier</button>
+          <button type="button" class="pick" data-code="21-1021.00">Social Worker</button>
+          <button type="button" class="pick" data-code="33-3051.00">Police Officer</button>
+          <button type="button" class="pick" data-code="53-3032.00">Truck Driver</button>
+          <button type="button" class="pick" data-code="11-1021.00">Operations Manager</button>
+          <button type="button" class="pick" data-code="47-2152.00">Plumber</button>
+          <button type="button" class="pick" data-code="47-2111.00">Electrician</button>
+          <button type="button" class="pick" data-code="51-4121.00">Welder</button>
+          <button type="button" class="pick" data-code="47-2031.00">Carpenter</button>
+          <button type="button" class="pick" data-code="49-9021.00">HVAC Technician</button>
+          <button type="button" class="pick" data-code="49-3023.00">Auto Mechanic</button>
+          <button type="button" class="pick" data-code="47-2061.00">Construction Worker</button>
+          <button type="button" class="pick" data-code="37-3011.00">Landscaper</button>
+          <button type="button" class="pick" data-code="37-2011.00">Janitor</button>
+          <button type="button" class="pick" data-code="39-5012.00">Hairdresser</button>
+          <button type="button" class="pick" data-code="35-2014.00">Restaurant Cook</button>
+          <button type="button" class="pick" data-code="47-2181.00">Roofer</button>
+          <button type="button" class="pick" data-code="47-2141.00">Painter</button>
+          <button type="button" class="pick" data-code="33-2011.00">Firefighter</button>
+          <button type="button" class="pick" data-code="31-1121.00">Home Health Aide</button>
+          <button type="button" class="pick" data-code="51-4041.00">Machinist</button>
+          <button type="button" class="pick" data-code="35-3031.00">Waiter</button>
+          <button type="button" class="pick" data-code="39-9011.00">Childcare Worker</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section fallback" id="fallback" hidden aria-labelledby="fallbackTitle">
+    <div class="wrap narrow">
+      <div class="panel">
+        <p class="eyebrow">No exact match</p>
+        <h2 id="fallbackTitle">We couldn't match "<span id="fallbackQuery"></span>"</h2>
+        <p class="lead">Pick the kind of work that fills most of your week and we'll show the typical score for that kind of work.</p>
+        <div class="cat-grid" id="catGrid">
+          <button type="button" class="cat" data-cat="desk"><strong>Mostly computer and desk work</strong><span>Typing, records, reports, data, billing, email</span></button>
+          <button type="button" class="cat" data-cat="mixed"><strong>A mix of desk and hands-on or people work</strong><span>Some computer work, some in-person or physical work</span></button>
+          <button type="button" class="cat" data-cat="care"><strong>Mostly in-person care or service</strong><span>Caring for, helping or serving people face to face</span></button>
+          <button type="button" class="cat" data-cat="hands"><strong>Mostly hands-on, physical or trade work</strong><span>Building, fixing, driving, moving, making things</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section results" id="results" hidden aria-labelledby="resultJob" aria-live="polite">
+    <div class="wrap">
+      <div class="result-card">
+        <div class="score-side">
+          <p class="eyebrow">AI exposure score</p>
+          <h2 id="resultJob" class="result-job"></h2>
+          <p class="onet-title" id="onetTitle"></p>
+          <div class="gauge" id="gauge" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="AI exposure score">
+            <svg viewBox="0 0 200 120" aria-hidden="true">
+              <path class="gauge-bg" d="M20 105 A80 80 0 0 1 180 105" pathLength="100"/>
+              <path class="gauge-fg" id="gaugeFg" d="M20 105 A80 80 0 0 1 180 105" pathLength="100"/>
+            </svg>
+            <div class="gauge-num"><span id="scoreNum">0</span><small>/ 100</small></div>
+          </div>
+          <p class="tier" id="tierLabel"></p>
+          <p class="verdict" id="verdict"></p>
+          <button type="button" class="btn btn-light btn-sm" id="againBtn">Check another job</button>
+        </div>
+        <div class="break-side">
+          <h3 class="break-title">What this score means</h3>
+          <p class="break-lead" id="breakLead"></p>
+          <div class="bars" id="bars">
+            <div class="bar-row"><span>Computer &amp; information tasks</span><div class="bar"><i id="barDesk"></i></div><b id="barDeskV"></b></div>
+            <div class="bar-row"><span>Hands-on, physical &amp; care tasks</span><div class="bar"><i id="barHands" class="h"></i></div><b id="barHandsV"></b></div>
+          </div>
+          <div class="tasks">
+            <div class="task-col">
+              <h3>What AI handles easily</h3>
+              <ul id="aiTasks"></ul>
+            </div>
+            <div class="task-col">
+              <h3>What stays human or physical</h3>
+              <ul id="humanTasks"></ul>
+            </div>
+          </div>
+          <details class="method">
+            <summary>How this score is calculated</summary>
+            <p>This is a <strong>task-exposure estimate based on public BLS/O*NET task categories</strong>. It uses the importance ratings (1 to 5) that workers and analysts give to O*NET Generalized Work Activities for each occupation, from the O*NET 30.1 Database (December 2025 release, sponsored by the U.S. Department of Labor).</p>
+            <p>We average six computer and information activities (Working with Computers; Processing Information; Documenting/Recording Information; Evaluating Information to Determine Compliance with Standards; Performing Administrative Activities; Analyzing Data or Information) and six hands-on, physical and care activities (Performing General Physical Activities; Handling and Moving Objects; Assisting and Caring for Others; Repairing and Maintaining Mechanical Equipment; Operating Vehicles, Mechanized Devices, or Equipment; Inspecting Equipment, Structures, or Materials). The score is the computer-and-information share of those two averages, scaled to 0&ndash;100.</p>
+            <p>It measures how much of the work is the kind AI handles easily. It is not a prediction that any specific job will be eliminated, and it is not a government forecast.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section next" id="what-to-do" aria-labelledby="whatToDo">
+    <div class="wrap">
+      <p class="eyebrow">Your next move</p>
+      <h2 id="whatToDo">What to do if AI takes your job</h2>
+      <p class="lead next-lead">Whichever side of the score you're on, the question is the same: will you be working for the change, or owning it?</p>
+      <div class="duo">
+        <article class="duo-card duo-capital" id="capital-updates">
+          <p class="eyebrow">For earners</p>
+          <h3>Get on the owning side.</h3>
+          <p class="duo-copy">Worried about AI taking your job? The most durable seat is on the owning side. Follow BCI as we work to acquire physical-work businesses, scale them with AI, and build a planned path to transition them to employee-owned ESOPs.</p>
+          <form class="duo-form" data-contact-source="website-ai-job-calc-updates">
+            <input type="hidden" name="interest" value="Early access updates">
+            <div aria-hidden="true" class="hp"><label for="capWebsite">Leave this field empty</label><input id="capWebsite" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+            <label class="sr-only" for="capName">Name</label>
+            <input id="capName" name="name" type="text" required maxlength="120" autocomplete="name" placeholder="Your name">
+            <label class="sr-only" for="capEmail">Email</label>
+            <input id="capEmail" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="Your email">
+            <button class="btn btn-gold" type="submit">Join the Early-Access List</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+          <p class="disclaimer">Updates only&mdash;not an offer to sell or a solicitation of an offer to buy any security. No money or investment commitment is being solicited.</p>
+          <p class="duo-alt"><a href="/early-access/#join">Or join on the Contact page <span>&rarr;</span></a></p>
+        </article>
+
+        <article class="duo-card duo-seller" id="sell-to-bci">
+          <p class="eyebrow">For business owners</p>
+          <h3>Sell to BCI while your business is strong.</h3>
+          <p class="duo-copy">Own a physical-work business? Buyers are paying close attention to how companies handle AI, and most owners wait too long to plan an exit. Sell to BCI while your business is strong&mdash;we plan to modernize operations with AI, keep it local, and build the path to sell it to your crew as an ESOP.</p>
+          <form class="duo-form" data-contact-source="website-ai-job-calc-seller">
+            <input type="hidden" name="interest" value="Selling my business">
+            <div aria-hidden="true" class="hp"><label for="sellWebsite">Leave this field empty</label><input id="sellWebsite" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+            <label class="sr-only" for="sellName">Name</label>
+            <input id="sellName" name="name" type="text" required maxlength="120" autocomplete="name" placeholder="Your name">
+            <label class="sr-only" for="sellEmail">Email</label>
+            <input id="sellEmail" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="Your email">
+            <button class="btn btn-dark" type="submit">Start a confidential conversation</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+          <p class="disclaimer">Confidential. We'll reach out personally about your business.</p>
+          <p class="duo-alt"><a href="/early-access/#join">Or use the Contact page and choose &ldquo;Selling my business&rdquo; <span>&rarr;</span></a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap narrow">
+      <p class="eyebrow">FAQ</p>
+      <h2 id="faqTitle">Questions about AI and your job</h2>
+      <details open><summary>Will AI take my job?</summary><p>It depends on the tasks in your job. Work built on computers, paperwork, records and data analysis is the most exposed to AI. Hands-on, physical and in-person care work is less exposed. This calculator estimates how exposed your job's tasks are using public O*NET work activity ratings. It is an estimate, not a prediction that any specific job will be eliminated.</p></details>
+      <details><summary>Is my job safe from AI?</summary><p>Type or pick your job title to see your AI exposure score from 0 to 100 and a plain-English breakdown of which tasks AI handles easily and which stay with people. A lower score means more of the job depends on hands-on, physical or caring work.</p></details>
+      <details><summary>Will AI replace my job, or just change it?</summary><p>AI usually takes over specific tasks before it takes a whole job. Your results show which of your job's tasks AI handles easily, such as processing information, documenting and recording, and administrative work, and which tasks stay human, such as physical work, repairs, and assisting and caring for others.</p></details>
+      <details><summary>How is the AI job risk score calculated?</summary><p>The score compares how important computer and information work activities are in an occupation with how important hands-on, physical and caring work activities are, using importance ratings from the public O*NET 30.1 Database (U.S. Department of Labor). It is a task-exposure estimate, not a government forecast.</p></details>
+      <details><summary>What to do if AI takes my job?</summary><p>Look at which of your tasks AI handles easily and which stay human, build skills around the tasks that stay human, and think about getting on the owning side. BCI buys high-profit, risk-managed businesses and builds a planned path to employee ownership. You can <a href="#capital-updates">join the BCI waitlist</a> for updates. Updates, not investment offers.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="site-footer">
+  <div class="wrap foot-top">
+    <div class="foot-brand"><img src="/images/logo.png" alt="BCI"><p class="foot-tag">Open-sourcing the entire US economy.</p></div>
+    <div class="foot-cols">
+      <div><h4>Pages</h4><a href="/about/">About</a><a href="/automation/">Raven Automation</a><a href="/#how-it-works">How It Works</a><a href="/team/">Team</a><a href="/early-access/">Contact</a><a href="/will-ai-take-my-job/">AI Job Calculator</a></div>
+      <div><h4>Follow</h4>
+        <div class="socials">
+          <a href="https://www.instagram.com/bcicapital/" target="_blank" rel="noopener" aria-label="BCI on Instagram"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" class="f"/></svg></a>
+          <a href="https://www.facebook.com/bciacquisitions" target="_blank" rel="noopener" aria-label="BCI on Facebook"><svg viewBox="0 0 24 24"><path d="M14 8.5h2.5V5H14c-2.2 0-3.5 1.5-3.5 3.7V11H8v3.4h2.5V21H14v-6.6h2.4l.5-3.4H14V9.2c0-.4.3-.7.7-.7z" class="f"/></svg></a>
+          <a href="https://x.com/bcicapitalio" target="_blank" rel="noopener" aria-label="BCI on X"><svg viewBox="0 0 24 24"><path class="f" transform="translate(3.1 3.1) scale(.74)" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
+          <a href="https://www.tiktok.com/@bciacquisitions" target="_blank" rel="noopener" aria-label="BCI on TikTok"><svg viewBox="0 0 24 24"><path d="M14.5 3c.4 2.4 1.9 3.9 4.5 4.2v3.1c-1.6 0-3.1-.5-4.4-1.4v6.2a5.3 5.3 0 1 1-5.3-5.3c.3 0 .6 0 .9.1v3.2a2.2 2.2 0 1 0 1.3 2V3h3z" class="f"/></svg></a>
+          <a href="https://www.youtube.com/@bcicapital" target="_blank" rel="noopener" aria-label="BCI on YouTube"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z" class="f"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap foot-bottom"><span>&copy; 2026 BCI</span></div>
+</footer>
+<script src="/assets/contact-form.js"></script>
+<script src="/about-v2/about.js"></script>
+<script src="/will-ai-take-my-job/calc.js" defer></script>
+</body>
+</html>
