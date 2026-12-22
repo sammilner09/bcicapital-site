@@ -50,6 +50,11 @@
 .links a.nav-risk::before{content:"";position:absolute;left:-10px;top:9px;bottom:9px;width:1px;background:var(--line,#ddd)}
 .links a.nav-risk.current{color:var(--ink);background:var(--soft)}
 @media(max-width:980px){.links a.nav-risk{margin:8px 0 0;border-top:1px solid var(--line,#ddd);border-radius:0;padding-top:16px}.links a.nav-risk::before{display:none}}
+/* Lead catchphrases */
+.catchphrases{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 18px;margin:0 auto 22px;font-size:clamp(20px,1.9vw,26px);font-weight:500;letter-spacing:-.015em;line-height:1.3;color:var(--ink)}
+.catchphrases span{white-space:nowrap}
+.catchphrases .cp-dot{width:7px;height:7px;border-radius:50%;background:var(--gold);flex:none}
+@media(max-width:600px){.catchphrases{flex-direction:column;gap:6px;margin-bottom:18px}.catchphrases .cp-dot{display:none}}
 </style>
 </head>
 <body>
@@ -76,6 +81,7 @@
     <div class="hero-in">
       <div class="hero-brand"><img src="/about-v2/logo-icon.png" alt=""><span>BCI Capital</span></div>
       <h1 id="join">Own the change.</h1>
+      <p class="catchphrases"><span>Own the machine, not the job.</span><span class="cp-dot" aria-hidden="true"></span><span>Your company, your future.</span></p>
       <p class="sub">Worried about AI taking your job? The most durable seat is on the owning side. Follow BCI as we work to acquire physical-work businesses, scale them with AI, and build a planned path to transition them to employee-owned ESOPs.</p>
     </div>
   </section>
