@@ -96,13 +96,13 @@ footer b{color:#fff}
 a.goal-point{display:block;text-decoration:none;color:inherit}
 a.goal-point h3{color:var(--ink)}
 a.goal-point:hover{border-color:var(--mint)}
-.esop-story{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:start}
-.esop-note{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:var(--radius);padding:26px 28px}
-.esop-note h3{margin-top:0}
-.esop-note p:last-child{margin-bottom:0}
+.eo-story{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:start}
+.eo-note{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:var(--radius);padding:26px 28px}
+.eo-note h3{margin-top:0}
+.eo-note p:last-child{margin-bottom:0}
 .peer{margin-top:28px}
 @media(max-width:860px){
- .goal-points,.playbook,.auto-hero,.esop-story{grid-template-columns:1fr}
+ .goal-points,.playbook,.auto-hero,.eo-story{grid-template-columns:1fr}
 }
 
 nav a.l.active{color:var(--ink);border-bottom-color:var(--mint)}
